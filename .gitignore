@@ -1,0 +1,6 @@
+work/
+findings/
+semillas/
+*.pyc
+__pycache__/
+*.log
